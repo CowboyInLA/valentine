@@ -1,0 +1,131 @@
+{
+  "theme": {
+    "name": "Midnight Romance",
+    "mode": "dark",
+    "emotional_archetype": "Jewel & Luxury",
+    "description": "A deep, intimate atmosphere inspired by candlelight dinners and cinematic love stories. Rich burgundy tones, warm gold accents, and fluid motion."
+  },
+  "colors": {
+    "palette": {
+      "primary": "#4A0404",
+      "primary_foreground": "#F5E6D3",
+      "secondary": "#2A0A0A",
+      "secondary_foreground": "#E6C288",
+      "accent": "#D4AF37",
+      "accent_foreground": "#1A0505",
+      "background": "#1a0505",
+      "foreground": "#F5E6D3",
+      "muted": "#3A1515",
+      "muted_foreground": "#D4B4B4",
+      "border": "#5C1B1B",
+      "input": "#3A1515",
+      "ring": "#E6C288"
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, rgba(26,5,5,0) 0%, #1a0505 100%)",
+      "card_shine": "linear-gradient(45deg, transparent 25%, rgba(230, 194, 136, 0.1) 50%, transparent 75%)"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif",
+      "handwritten": "Great Vibes, cursive"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-5xl font-semibold tracking-wide",
+      "body": "text-lg md:text-xl leading-relaxed",
+      "caption": "text-sm tracking-widest uppercase opacity-80"
+    }
+  },
+  "layout": {
+    "container": "max-w-md mx-auto min-h-screen flex flex-col relative overflow-hidden",
+    "spacing": {
+      "section_gap": "gap-8 md:gap-12",
+      "internal_padding": "p-6 md:p-8"
+    },
+    "z_index": {
+      "background": "-10",
+      "overlay": "0",
+      "content": "10",
+      "modal": "50"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#E6C288] text-[#2A0A0A] hover:bg-[#D4AF37] rounded-full px-8 py-4 font-serif text-xl shadow-[0_0_20px_rgba(230,194,136,0.3)] transition-all duration-300 transform hover:scale-105 active:scale-95",
+      "ghost": "bg-transparent border border-[#5C1B1B] text-[#D4B4B4] hover:bg-[#5C1B1B]/20 rounded-full px-6 py-3 font-sans text-sm backdrop-blur-sm transition-all"
+    },
+    "cards": {
+      "glass": "bg-[#2A0A0A]/60 backdrop-blur-xl border border-[#E6C288]/20 shadow-xl rounded-2xl p-6"
+    },
+    "inputs": {
+        "text": "bg-[#2A0A0A]/40 border-[#5C1B1B] text-[#F5E6D3] placeholder:text-[#D4B4B4]/50 focus:border-[#E6C288] focus:ring-1 focus:ring-[#E6C288] rounded-lg px-4 py-3"
+    }
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.8, "ease": [0.43, 0.13, 0.23, 0.96] }
+    },
+    "text_reveal": {
+      "initial": { "opacity": 0, "y": 10 },
+      "animate": { "opacity": 1, "y": 0 },
+      "transition": { "delay": 0.2, "duration": 1 }
+    },
+    "heart_beat": {
+        "scale": [1, 1.1, 1],
+        "transition": { "repeat": "Infinity", "duration": 1.5 }
+    }
+  },
+  "visual_enhancers": {
+    "texture": "url('https://www.transparenttextures.com/patterns/stardust.png')",
+    "effects": [
+      "Floating Hearts Background (Canvas/Particle)",
+      "Vignette Overlay (radial-gradient)",
+      "Film Grain (CSS noise)"
+    ]
+  },
+  "images": {
+    "slideshow": [
+        "https://images.unsplash.com/photo-1658851866325-49fb8b7fbcb2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxyb21hbnRpYyUyMGNvdXBsZSUyMGFlc3RoZXRpYyUyMHN1bnNldHxlbnwwfHx8fDE3NzA5OTU5OTB8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1647843702104-daa0ed3ff740?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxyb21hbnRpYyUyMGNvdXBsZSUyMGFlc3RoZXRpYyUyMHN1bnNldHxlbnwwfHx8fDE3NzA5OTU5OTB8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1715614177635-8d1f3917671d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwzfHxyb21hbnRpYyUyMGNvdXBsZSUyMGFlc3RoZXRpYyUyMHN1bnNldHxlbnwwfHx8fDE3NzA5OTU5OTB8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1699726256380-d1e393507b4b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxyb21hbnRpYyUyMGNvdXBsZSUyMGFlc3RoZXRpYyUyMHN1bnNldHxlbnwwfHx8fDE3NzA5OTU5OTB8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1760102994369-14f5751fb64f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHw0fHxhZXN0aGV0aWMlMjBmbG93ZXJzJTIwbG92ZSUyMHJvbWFuY2V8ZW58MHx8fHwxNzcwOTk2MDAxfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1579287582449-194c5c4bf429?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxhZXN0aGV0aWMlMjBmbG93ZXJzJTIwbG92ZSUyMHJvbWFuY2V8ZW58MHx8fHwxNzcwOTk2MDAxfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1697497343916-a46b3df84328?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxhZXN0aGV0aWMlMjBmbG93ZXJzJTIwbG92ZSUyMHJvbWFuY2V8ZW58MHx8fHwxNzcwOTk2MDAxfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1671190569884-d8e829254262?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwyfHxhZXN0aGV0aWMlMjBmbG93ZXJzJTIwbG92ZSUyMHJvbWFuY2V8ZW58MHx8fHwxNzcwOTk2MDAxfDA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "flows": {
+    "landing": {
+      "elements": ["Greeting Text", "Name Input (Pre-filled)", "Lanjut Button (Yes)", "Tidak Button (Escape)"],
+      "interaction": "The 'Tidak' button must use absolute positioning and random coordinate generation on hover/click to escape the cursor. The 'Lanjut' button initializes the audio context."
+    },
+    "greeting": {
+      "elements": ["Romantic Message Text", "Background Music Start"],
+      "animation": "Fade in text line by line. Soft background pulse."
+    },
+    "slideshow": {
+      "elements": ["Horizontal Infinite Scroll Container", "8 Images"],
+      "behavior": "Auto-scroll left. Slow speed. Pause on hover optional."
+    },
+    "closing": {
+      "elements": ["Thank You Message", "Heart Burst Animation"],
+      "tone": "Warm, final, sincere."
+    }
+  },
+  "instructions_to_main_agent": [
+    "INSTALL: framer-motion, lucide-react, canvas-confetti (for heart burst), react-use (for audio control if needed).",
+    "AUDIO: Use a hidden <audio> tag. Trigger .play() ONLY after the user clicks the first interaction button (Lanjut) to bypass browser autoplay policies.",
+    "FONTS: Import 'Playfair Display' and 'Great Vibes' from Google Fonts in index.css.",
+    "IMAGES: Use the provided Unsplash URLs for the slideshow.",
+    "NO-BUTTON: Implement the 'runaway' logic using state for position {top, left} and updating it onMouseEnter.",
+    "RESPONSIVE: Ensure the slideshow works on mobile (touch scroll enabled).",
+    "THEME: Force dark mode styling by default. Do not use white backgrounds."
+  ]
+}
