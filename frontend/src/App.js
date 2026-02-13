@@ -8,7 +8,7 @@ import { Heart } from 'lucide-react';
 
 const LandingPage = () => {
   const navigate = useNavigate();
-  const [noButtonPosition, setNoButtonPosition] = useState({ top: '50%', left: '50%' });
+  const [noButtonPosition, setNoButtonPosition] = useState({ top: '400px', left: '880px' });
   const [isNoButtonMoving, setIsNoButtonMoving] = useState(false);
 
   const moveNoButton = () => {
